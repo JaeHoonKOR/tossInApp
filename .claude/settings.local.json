@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:developers-apps-in-toss.toss.im)",
+      "WebFetch(domain:tossmini-docs.toss.im)",
+      "mcp__tavily__tavily-extract",
+      "mcp__sequential-thinking__sequentialthinking",
+      "mcp__tavily__tavily-search",
+      "Bash(npx create-next-app@latest community-feed --typescript --tailwind --app --no-src-dir --import-alias \"@/*\")",
+      "Bash(npx create-next-app@latest community-feed --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npm install)",
+      "Bash(npm run dev)",
+      "Bash(curl http://localhost:3001 -s -o /dev/null -w \"%{http_code}\")",
+      "Bash(npm install @apps-in-toss/web-framework)",
+      "Bash(npm install @apps-in-toss/web-framework --legacy-peer-deps)",
+      "Bash(npx granite --help)",
+      "Bash(npx granite dev)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(taskkill /F /PID 34480)",
+      "Bash(timeout 15 bash:*)",
+      "Bash(dir:*)",
+      "WebSearch",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
